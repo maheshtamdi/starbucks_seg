@@ -3,7 +3,6 @@
 # Starbucks Customer Segmentation
 
 **Duration:** Apr’24 – May’24
-**Type:** Self Project
 
 ## 📌 Overview
 
